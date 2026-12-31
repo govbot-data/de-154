@@ -1,0 +1,14 @@
+{
+  "name": "House",
+  "classification": "lower",
+  "parent_id": "552cc296-0513-11f2-84af-cadd8e2cdfd0",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:de/government",
+    "name": "Delaware",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:de"
+  }
+}
