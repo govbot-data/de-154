@@ -1,0 +1,10 @@
+Title: Legislation Document
+Official Title: 
+Source: versions - Bill Text
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Legislation Document SPONSOR: Rep. K. Williams & Sen. Walsh & Sen. Mantzavinos Reps. Burns, Griffith, K. Johnson, Krantz, Morrison, Neal, Norman, Osienski, Redlawsk, Ross Levin, Snyder-Hall, Wilson-Anton, Michael Smith; Sens. Pinkney, Cruce, Frisby, Hoffner, Pettyjohn HOUSE OF REPRESENTATIVES 154th GENERAL ASSEMBLY HOUSE BILL NO. 45 AN ACT TO AMEND TITLE 17 OF THE DELAWARE CODE RELATING TO SNOW REMOVAL IN NONMUNICIPAL RESIDENTIAL COMMUNITIES. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE: Section 1. Amend § 521, Title 17 of the Delaware Code by making deletions as shown by strike through and insertions as shown by underline as follows: § 521. Snow removal in nonmunicipal residential communities. (a) For purposes of this section: (5) “Snowstorm” means a snowstorm event whose accumulation within the relevant maintenance district is equal to or greater than 4 inches, 3 inches, as determined by the Department. Section 2. This Act takes effect upon enactment and applies to snowstorms occurring during the 2026-2027 snow season and each subsequent snow season. This Act is retroactive and permits reimbursement for snow removal during any snowstorm with an accumulation equal to or greater than 3 inches during the 2026-2027 snow season. This retroactive provision does not apply to years prior to the 2026-2027 snow season. SYNOPSIS This Act lowers the snowfall accumulation threshold in the definition of “Snowstorm” from 4 inches to 3 inches for purposes of snow removal reimbursement in nonmunicipal residential communities. This Act takes effect upon enactment and applies to the 2026–2027 snow season and subsequent snow seasons, including snowstorms occurring during the 2026–2027 snow season before enactment.
